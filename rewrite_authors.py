@@ -1,0 +1,4 @@
+GIT_AUTHOR_NAME = b'Logiclayer1111'
+GIT_AUTHOR_EMAIL = b'atn2122804@gmail.com'
+GIT_COMMITTER_NAME = b'Logiclayer1111'
+GIT_COMMITTER_EMAIL = b'atn2122804@gmail.com'
